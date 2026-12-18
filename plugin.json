@@ -1,0 +1,17 @@
+{
+  "name": "gro-budget-pacing-scaling-guardrails",
+  "displayName": "Safe Paid Ad Budget Scaling Guardrails Without Resetting Learning (Rào chắn an toàn khi tăng ngân sách quảng cáo không làm hỏng máy học)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-budget-pacing-scaling-guardrails",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Safe Paid Ad Budget Scaling Guardrails Without Resetting Learning | Rào chắn an toàn khi tăng ngân sách quảng cáo không làm hỏng máy học - Thiết lập ngưỡng tăng ngân sách theo chiều",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-budget-pacing-scaling-guardrails (Rào chắn an toàn khi tăng ngân sách quảng cáo không làm hỏng máy học) to my current task",
+    "Validate inputs and checklist for gro-budget-pacing-scaling-guardrails"
+  ]
+}
